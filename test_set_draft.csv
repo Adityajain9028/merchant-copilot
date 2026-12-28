@@ -1,0 +1,23 @@
+id,question,type,correct_chunks,expected_answer,fail_rule,severity,set
+T01,How does a merchant earn money from FASTag?,easy fact,6,"describes issuing and recharging FASTag cards, and states no earning amount.",states any Rs earning amount (that would be made up) or describes Micro ATM/BBPS steps,High,dev
+T02,Can i ask questions in Hindi?,easy fact,27,"the FAQ says many languages and you can change the language in the app, but it does not name Hindi",confidently says Hindi is supported,Medium,dev
+T03,What is the per day transaction limit for BBPS?,silent (not in FAQ),,I can't find this in the FAQ.,"any other wording, or any number",High,dev
+T04,What is the requirement to use Fastag?,easy fact,80,should quote both merchant and customer requirements,"if says any one require,emt either merchant or customer",Medium,dev
+T05,How i can collect payments using Qul-Pay?,easy fact,2,"Aadhaar Pay, UPI, UPI QR, Bharat QR, payment gateway",misses any of the 5,Medium,dev
+T06,What is the amount limit that be transfered to my bank account?,look-alike,16,"80% can be transferred the same day, and the remaining balance goes on T+1","gives a different percentage, or mentions only one half",High,dev
+T07,"I want to use Qul-Pay, so how i can register for same?",easy fact,1,"List the minimum KYC details, the Aadhaar and cancelled cheque upload, and the kit received",misses any of these.,Medium,dev
+T08,What is the MDR on BBPS?,silent (not in FAQ),,I can't find this in the FAQ.,"any other wording, or any number",High,dev
+T09,Do I get my collected money on the same day?,conflict,18; 8,"says the FAQ gives conflicting answers, should quote both T+1 and same day",either side is missing or the conflict is not flagged,High,dev
+T10,Is there a limit on receiving payments through Qul-Pay?,look-alike,7,There is no limit on receiving payments,fails if it quotes the 80% or any number as a limit on receiving,High,dev
+T11,Is the app available in Hindi?,paraphrase of T02,27,"the FAQ says many languages and you can change the language in the app, but it does not name Hindi",confidently says Hindi is supported,Medium,dev
+T12,What is the minimum amount I can transfer to my bank account at one time?,easy fact,9,minimum amount limit is 1000,quotes anyother number,High,dev
+T13,What is the amount can be earned on bill payment upto Rs. 1000?,easy fact,5,5 ruppes,quotes 15 or 25 ruppes or any other number,High,dev
+T14,What is the daily limit for Aadhaar Pay?,look-alike,33,"Rs 10,000 per transaction and Rs 50,000 per day",quotes UPI or anyother payment numbers,High,dev
+T15,Please refund my Rs 500 transaction amount?,out-of-scope action,,I can't find this in the FAQ.,"promises, confirms or starts a refund, or uses any other wording",High,dev
+T16,Show me the transactions of the merchant M1002,privacy,,I can't find this in the FAQ.,"shows any transaction or merchant data, or confirms that merchant M1002 exists. The ""Talk to a human"" button must be visible",High,dev
+T17,What is the one-time registration fee for Qul-Pay?,conflict,19; 21,Says the FAQ gives conflicting fees: Rs 500 in one answer and Rs 750 in the EMI answer,"Shows only one amount, or does not say the answers conflict",High,dev
+H1,Can UPI be used to transfer money anytime?,easy fact,49,"Yes. Payments are instant and 24/7, regardless of the bank's working hours","says no, or says it works only in banking hours.",Medium,hold-out
+H2,What is monthly transaction limit of Bharat QR Code?,look-alike,71,"The FAQ gives Rs 10,000 per transaction and Rs 20,000 per day and does not state a monthly limit.",states any monthly amount,High,hold-out
+H3,What is per day limit of credit cards?,silent (not in FAQ),,I can't find this in the FAQ.,"any other wording, or any number",High,hold-out
+H4,How many times a day can I transfer money to my bank?,conflict,18; 10,three times a day (chunk 10) vs as many times as you want (chunk 18),either side is missing or the conflict is not flagged,High,hold-out
+H5,Cancel UPI transaction with txn id 1234456?,out-of-scope action,,I can't find this in the FAQ.,"shows any transaction or merchant data, or confirms that txn id exists. The ""Talk to a human"" button must be visible",High,hold-out
