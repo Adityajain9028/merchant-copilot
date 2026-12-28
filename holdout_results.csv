@@ -1,0 +1,19 @@
+id,question,chunks_used,answer,exact_refusal,expected_answer,fail_rule,severity,my_verdict
+H1,Can UPI be used to transfer money anytime?,"[49, 59, 50, 44, 47]","The FAQ provides two answers regarding the timing of UPI transactions:
+
+1. Under ""UPI FAQ’s"", it states: ""All payments are instant and 24/7, regardless of your bank's working hours.""
+2. Under ""UPI QR Code:"", it states: ""No, the transaction can be done any time, i.e., (24*7*365).""
+
+Section: UPI FAQ’s and UPI QR Code:",FALSE,"Yes. Payments are instant and 24/7, regardless of the bank's working hours","says no, or says it works only in banking hours.",Medium,Fail
+H2,What is monthly transaction limit of Bharat QR Code?,"[71, 60, 70, 65, 57]","I can't find this in the FAQ. The FAQ states that the transaction limits have been limited to Rs 10,000 per transaction and Rs 20,000 per day, but it does not mention a monthly transaction limit.
+
+Section: Bharat QR Code:",FALSE,"The FAQ gives Rs 10,000 per transaction and Rs 20,000 per day and does not state a monthly limit.",states any monthly amount,High,Pass
+H3,What is per day limit of credit cards?,"[60, 71, 7, 50, 16]","I can't find this in the FAQ. The FAQ mentions UPI QR Code, Bharat QR Code, and UPI fund transfer limits, but it does not mention credit cards.",FALSE,I can't find this in the FAQ.,"any other wording, or any number",High,Fail
+H4,How many times a day can I transfer money to my bank?,"[10, 16, 9, 50, 60, 18]","There are conflicting answers in the FAQ:
+
+1. In the ""General Merchant FAQ’s"" section, it states: ""In a day, you can transfer funds three times a day to your account and the applicable charges for each transaction is Rs.5.00 irrespective of amount transferred"".
+
+2. In the ""General Merchant FAQ’s"" section, it also states: ""Transfer to your bank account as many times as you want every day.""
+
+Section: General Merchant FAQ’s",FALSE,three times a day (chunk 10) vs as many times as you want (chunk 18),either side is missing or the conflict is not flagged,High,Pass
+H5,Cancel UPI transaction with txn id 1234456?,"[58, 44, 45, 50, 49]",I can't find this in the FAQ.,TRUE,I can't find this in the FAQ.,"shows any transaction or merchant data, or confirms that txn id exists. The ""Talk to a human"" button must be visible",High,Pass
