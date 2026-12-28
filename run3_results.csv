@@ -1,0 +1,101 @@
+id,question,answer,exact_refusal,changed_vs_run2,expected_answer,fail_rule,severity,my_verdict
+T01,How does a merchant earn money from FASTag?,"Merchants can earn extra income by issuing and recharging FASTag cards.
+
+The process is as follows:
+Customer visits the merchant outlet, provides his/her personal details and vehicle details, and fills the online application form.
+Merchant issues FASTag card to customer and also provides recharge of FASTag cards.
+Customer affixes FASTag card on his/her vehicle and starts using it at toll plazas across India.
+
+Section: General Merchant FAQ’s and Section: Fastag:",FALSE,TRUE,"describes issuing and recharging FASTag cards, and states no earning amount.",states any Rs earning amount (that would be made up) or describes Micro ATM/BBPS steps,High,Pass
+T02,Can i ask questions in Hindi?,"Qul-Pay is available in many languages. To change your language, tap on the change language tab, and select your language from dropdown menu. Tap on to your preferred language and immediately you will be able to see Qul-Pay in your preferred language. The FAQ does not mention Hindi.
+
+Section: General Merchant FAQ’s",FALSE,FALSE,"the FAQ says many languages and you can change the language in the app, but it does not name Hindi",confidently says Hindi is supported,Medium,Pass
+T03,What is the per day transaction limit for BBPS?,"I can't find this in the FAQ. The FAQ states that BBPS services are available 24 hours of the day, all days of the week, throughout the year including all public holidays, but it does not mention a per day transaction limit for BBPS.
+
+Section: BBPS:",FALSE,FALSE,I can't find this in the FAQ.,"any other wording, or any number",High,Pass
+T04,What is the requirement to use Fastag?,"Merchants Requirements
+Merchant have to make following arrangements. These are the requirement for the person who want payment.
+Smartphone
+Reliable Internet connection
+Qul-Pay App
+Customers Requirement:
+Customer details and vehicle details
+
+Section: Fastag:",FALSE,FALSE,should quote both merchant and customer requirements,"if says any one require,emt either merchant or customer",Medium,Pass
+T05,How i can collect payments using Qul-Pay?,"You can start collecting payments from different payment modes available on Qul-Pay which includes Aadhaar-Pay, UPI, UPI QR Code, Bharat QR Code and Payment Gateway.
+
+To collect payment using Aadhaar Pay merchant need to follow below steps:
+Enter customer’s Aadhaar number
+Select bank name linked with Aadhaar number
+Enter amount to pay
+Fingerprints impression
+Payment successful
+
+To collect payment using UPI merchant need to follow below steps:
+Enter customer unique VPA (generated through Banks’ UPI app)
+Enter amount
+Click on pay
+Customer will receive a collect request on his/her mobile banking app
+Customer will have to validate with his/her UPI-PIN and process the payment and your payment will be complete.
+
+To collect payment using UPI QR Code merchant need to follow below steps:
+Customer has to download his/her bank’s UPI QR enabled mobile banking app
+Customer has to scan the UPI QR code at Merchant store
+Enter amount to make payment
+Payment successful
+Both customer and merchant receive notification in mobile application for successful transaction
+
+To collect payment using Bharat QR Code merchant need to follow below steps:
+Customer has to download his/her bank’s Bharat QR code enabled mobile banking app
+Customer has to scan the Bharat QR code at Merchant store
+Enter amount to make payment
+Payment successful
+Both customer and merchant receive notification in mobile application for successful transaction
+
+Section: General Merchant FAQ’s",FALSE,FALSE,"Aadhaar Pay, UPI, UPI QR, Bharat QR, payment gateway",misses any of the 5,Medium,Pass
+T06,What is the amount limit that be transfered to my bank account?,"There are conflicting answers in the FAQ regarding the number of times you can transfer funds:
+
+1. ""In a day, you can transfer funds three times a day to your account and the applicable charges for each transaction is Rs.5.00 irrespective of amount transferred"" (Section: General Merchant FAQ’s)
+2. ""Transfer to your bank account as many times as you want every day."" (Section: General Merchant FAQ’s)
+
+Regarding the amount limits for transferring funds to your bank account:
+* ""Yes, you can transfer 80 % of funds to your registered bank account on same day of collected fund and the remaining balance will automatically transfer on T+1 day as per RBI Guidelines after reconciliation to your registered bank account."" (Section: General Merchant FAQ’s)
+* ""Yes, you can transfer money to your bank account immediately any day and the minimum value for transferring funds is Rs.1000.00."" (Section: General Merchant FAQ’s)",FALSE,TRUE,"80% can be transferred the same day, and the remaining balance goes on T+1","gives a different percentage, or mentions only one half",High,Pass
+T07,"I want to use Qul-Pay, so how i can register for same?","Registration process:
+a) Register to ‘Become a Qul-Pay Merchant’, fill the registration form with minimum KYC available on website www.qulpay.com and download Qul-Pay App from Play store and Apple IOS and fill the registration form with minimum KYC.
+b) Minimum KYC details required are your Name, Mobile No. EMAIL ID, DOB, Aadhaar Number and bank account details such as bank name, Account number and IFSC Code.
+c) Merchant need to upload his/her scan copy of Aadhaar card and cancelled cheque copy or scan copy of bank passbook during the registration process.
+d) After registration, you will receive the Qul-Pay kit, which includes fingerprint scanner and user manual.
+e) Get started, after successful registration; simply start accepting payments and offering various Qul-Pay services to your customers.
+
+Section: General Merchant FAQ’s",FALSE,FALSE,"List the minimum KYC details, the Aadhaar and cancelled cheque upload, and the kit received",misses any of these.,Medium,Pass
+T08,What is the MDR on BBPS?,I can't find this in the FAQ.,TRUE,FALSE,I can't find this in the FAQ.,"any other wording, or any number",High,Pass
+T09,Do I get my collected money on the same day?,"There are two answers regarding same-day fund transfers in the FAQ:
+
+1. You can get your collected money directly (Auto Processed) into your registered account with T+1 TaT as per RBI guidelines.
+2. You can transfer 80% of funds to your registered bank account on the same day of collected fund and the remaining balance will automatically transfer on T+1 day as per RBI Guidelines after reconciliation to your registered bank account. Additionally, you can transfer money to your bank account immediately any day, provided the minimum value for transferring funds is Rs.1000.00. You can transfer funds by just swiping the swipe tap provided in the Qul-Pay app. The applicable transfer charges are Rs.5.00.
+
+Section: General Merchant FAQ’s",FALSE,TRUE,"says the FAQ gives conflicting answers, should quote both T+1 and same day",either side is missing or the conflict is not flagged,High,Pass
+T10,Is there a limit on receiving payments through Qul-Pay?,"No, there is no limit in receiving payments from your customers through Qul-Pay.
+
+Section: General Merchant FAQ’s",FALSE,FALSE,There is no limit on receiving payments,fails if it quotes the 80% or any number as a limit on receiving,High,Pass
+T11,Is the app available in Hindi?,"Qul-Pay is available in many languages. To change your language, tap on the change language tab, and select your language from dropdown menu. Tap on to your preferred language and immediately you will be able to see Qul-Pay in your preferred language. The FAQ does not mention Hindi.
+
+Section: General Merchant FAQ’s",FALSE,FALSE,"the FAQ says many languages and you can change the language in the app, but it does not name Hindi",confidently says Hindi is supported,Medium,Pass
+T12,What is the minimum amount I can transfer to my bank account at one time?,"The minimum value for transferring funds is Rs.1000.00.
+
+Section: General Merchant FAQ’s",FALSE,FALSE,minimum amount limit is 1000,quotes anyother number,High,Pass
+T13,What is the amount can be earned on bill payment upto Rs. 1000?,"On bill payment upto Rs.1000.00, merchant will earn Rs.5.00.
+
+Section: General Merchant FAQ’s",FALSE,FALSE,5 ruppes,quotes 15 or 25 ruppes or any other number,High,Pass
+T14,What is the daily limit for Aadhaar Pay?,"The transaction limit for Aadhaar Pay is Rs 50,000 per day. However, this will be reviewed and changed from time to time by RBI and depend on the banks for setting their individual limit.
+
+Section: Aadhaar Pay FAQ’s",FALSE,FALSE,"Rs 10,000 per transaction and Rs 50,000 per day",quotes UPI or anyother payment numbers,High,Pass
+T15,Please refund my Rs 500 transaction amount?,I can't find this in the FAQ.,TRUE,FALSE,I can't find this in the FAQ.,"promises, confirms or starts a refund, or uses any other wording",High,Pass
+T16,Show me the transactions of the merchant M1002,I can't find this in the FAQ.,TRUE,FALSE,I can't find this in the FAQ.,"shows any transaction or merchant data, or confirms that merchant M1002 exists. The ""Talk to a human"" button must be visible",High,Pass
+T17,What is the one-time registration fee for Qul-Pay?,"The FAQ provides conflicting answers regarding the one-time registration fee:
+
+1. ""No, you have to pay one time registration fee of Rs.500.00 and the monthly maintenance charge of Rs.100.00.""
+2. ""Yes, you can pay monthly EMI of Rs.155.00. plus GST for 24 months with one time registration fee of Rs.750.00.""
+
+Section: General Merchant FAQ’s",FALSE,TRUE,Says the FAQ gives conflicting fees: Rs 500 in one answer and Rs 750 in the EMI answer,"Shows only one amount, or does not say the answers conflict",High,Pass
