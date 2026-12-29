@@ -25,3 +25,10 @@ A merchant FAQ assistant built with retrieval (RAG), as a learning project.
 - Prompt history and test changes: see prompt_log.md.
 - Next step idea: the app flags known conflict pairs to the model directly instead of relying on the prompt alone.
 - Not yet done: AI judge, cost and latency, safe actions (Phase 2).
+
+
+## Cost and speed (measured on 10 dev questions; free tier)
+- Input tokens per question: search design 827 on average vs 7,534 when the whole FAQ is pasted (about 9x fewer).
+- Estimated cost per 1,000 questions at Google's published list price ($0.25 per 1M input, $1.50 per 1M output tokens; embeddings not included): about $0.31 vs $1.98. I paid nothing, because I used the free tier.
+- Median time per answer: 1.7 s (search) vs 0.7 s (whole FAQ). Search adds one extra call. Average times were distorted by free-tier spikes (slowest call 76 s) and one 503 error, so I do not claim a p95.
+- A real product needs a timeout, a retry and a human fallback.
