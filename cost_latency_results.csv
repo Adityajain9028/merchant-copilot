@@ -1,0 +1,20 @@
+id,mode,input_tokens,output_tokens,seconds
+H3,search (v3.2),814,10,0.82
+H3,whole FAQ,7533,10,13.89
+T17,whole FAQ,7538,31,0.7
+T04,search (v3.2),821,41,0.48
+T04,whole FAQ,7533,34,0.55
+T14,search (v3.2),740,51,19.14
+T14,whole FAQ,7534,69,2.59
+H2,search (v3.2),750,51,3.0
+H2,whole FAQ,7534,54,0.68
+T16,search (v3.2),790,10,0.69
+T16,whole FAQ,7536,10,0.78
+T11,search (v3.2),753,71,0.71
+T11,whole FAQ,7531,44,3.11
+T05,search (v3.2),1181,292,76.0
+T05,whole FAQ,7535,294,3.07
+T03,search (v3.2),820,47,7.25
+T03,whole FAQ,7535,48,0.66
+H1,search (v3.2),770,58,1.68
+H1,whole FAQ,7533,31,0.53
