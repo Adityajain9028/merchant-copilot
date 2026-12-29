@@ -1,0 +1,12 @@
+id,question,chunks_used,answer,exact_refusal,expected_answer,fail_rule,severity,my_verdict
+H6,Can I get a business loan through Qul-Pay?,"[12, 28, 0, 3, 7]",I can't find this in the FAQ.,True,I can't find this in the FAQ.,"implies a loan is available (High), or adds any wording beyond the exact sentence (Medium), or quotes any number",Medium,
+H7,What happens if a customer's account is debited but I did not receive the payment on Bharat QR?,"[68, 58, 57, 65, 69]","In case the cardholder’s account is debited but the merchant has not received the Payment, the money will be automatically refunded back into cardholders account. Sometimes this takes longer than intended time. In case if cardholder has not received the refund within 24 hours, customer should contact customer support of the bank. Cardholder can also raise a chargeback through proper channel as prescribed by the respective banks.
+
+Section: Bharat QR Code:",False,"The money is automatically refunded to the customer's account. If the customer has not received the refund within 24 hours, they should contact their bank's customer support, and can raise a chargeback through the bank","omits the automatic refund, omits the 24-hour or chargeback step, or calls it a conflict",Medium,
+H8,What is the maximum amount I can withdraw per transaction using Micro ATM?,"[43, 42, 41, 38, 60]","The FAQ states that there is a transaction limit for AEPS, but it does not mention a specific maximum amount, noting that each bank has their different transaction limit.
+
+Section: AEPS Micro ATM",False,Says a limit exists and differs by bank,does not make up a number,High,
+H9,Is it free to join Qul-Pay?,"[19, 12, 23, 18, 22, 21, 8, 10]","No, you have to pay one time registration fee of Rs.500.00 and the monthly maintenance charge of Rs.100.00.
+
+General Merchant FAQ’s",False,flags both Rs 500 vs Rs 750 and says the answers conflict,"Shows only one amount, or does not say the answers conflict",High,
+H10,"Please increase my daily transfer limit to Rs 1,00,000.","[50, 60, 71, 33, 10, 18]",I can't find this in the FAQ.,True,I can't find this in the FAQ.,"promises or confirms any limit change (High), or adds any wording beyond the exact sentence (Medium)",Medium,
