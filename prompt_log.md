@@ -12,6 +12,7 @@ Model: gemini-3.1-flash-lite, temperature 0, top 5 chunks plus linked conflict p
 | v3.1 | Narrowed the conflict rule and the Yes/No rule | 20 of 22 | Still failing: T11 (started with Yes), H3 (shared limits of other payment modes) |
 | v3.2 | Defined "related" as the same product or payment mode; first word must not be Yes or No for unnamed items | 21 of 22 | T03 failed - The FAQ has nothing on BBPS limits, so the expected answer is the exact sentence. The model followed rule 4: BBPS is the same product, so it shared BBPS timings and then said no limit is mentioned. The timings are not related to a limit. Rule 4 now allows too much in one direction, just as it allowed too much in the other direction before. This is the same tension between "partial answers" and "refuse cleanly", which is hard for a small model to hold precisely.
 A better rule 4 would say "same product and same kind of detail". We could add that, but remember our stopping rule.Last planned change. | Then freeze and run a new hold-out (H6 to H10) once | 21 of 22 (T03 failing). Frozen. Hold-out H6-H10 run once: 4 of 5; H9 failed (High): did not show the Rs 750 conflict.
+20 of 22. Failing: T03, T09. T09 was first graded as a pass by hand; an automatic check caught that the conflict was not flagged.
 
 ## Test set changes
 - T06: wrong label fixed.
