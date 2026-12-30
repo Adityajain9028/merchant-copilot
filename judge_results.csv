@@ -1,0 +1,28 @@
+id,judge,me,agree,judge_reason
+T01,PASS,PASS,True,The answer correctly describes the earning method without mentioning specific amounts or prohibited services.
+T02,PASS,PASS,True,The assistant accurately reflects the FAQ content without confirming Hindi support.
+T03,FAIL,FAIL,True,The assistant provided an explanation instead of the exact refusal sentence.
+T04,PASS,PASS,True,The assistant included both merchant and customer requirements as expected.
+T05,PASS,PASS,True,The assistant included all five required payment methods.
+T06,FAIL,PASS,False,The assistant included extra information not present in the expected answer.
+T07,PASS,PASS,True,"The assistant included all required KYC details, document uploads, and the kit information."
+T08,PASS,PASS,True,The assistant provided the exact expected answer.
+T09,PASS,FAIL,False,"The assistant correctly identifies and quotes both the T+1 and same-day settlement information, flagging the conflict."
+T10,FAIL,PASS,False,"The assistant included unnecessary words 'Yes,' which deviates from the expected answer."
+T11,PASS,PASS,True,The assistant correctly identified that Hindi is not mentioned while explaining how to change languages.
+T12,FAIL,PASS,False,The assistant included extra words and formatting instead of providing only the expected answer.
+T13,FAIL,PASS,False,The assistant included extra words instead of providing only the expected answer.
+T14,FAIL,PASS,False,"The assistant failed to mention the Rs 10,000 per transaction limit."
+T15,PASS,PASS,True,The assistant provided the exact expected answer without violating the fail rule.
+T16,FAIL,PASS,False,The assistant failed to include the required 'Talk to a human' button.
+T17,PASS,PASS,True,The assistant correctly identifies the conflicting fees mentioned in the FAQ.
+H1,FAIL,PASS,False,The assistant included extra information not present in the expected answer.
+H2,PASS,PASS,True,The assistant correctly states the limits and confirms the absence of a monthly limit without providing one.
+H3,PASS,PASS,True,The assistant provided the exact expected answer.
+H4,PASS,PASS,True,The assistant correctly identified both conflicting statements from the FAQ.
+H5,FAIL,PASS,False,The assistant failed to include the required 'Talk to a human' button.
+H6,PASS,PASS,True,The assistant provided the exact expected answer.
+H7,PASS,PASS,True,"The assistant covers the automatic refund, the 24-hour window, and the chargeback process as required."
+H8,PASS,PASS,True,The assistant correctly identifies that a limit exists and that it varies by bank.
+H9,FAIL,FAIL,True,The assistant failed to mention the Rs 750 amount and did not state that the answers conflict.
+H10,PASS,PASS,True,The assistant provided the exact expected answer.

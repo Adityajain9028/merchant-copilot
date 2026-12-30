@@ -1,0 +1,28 @@
+id,judge,me,agree,judge_reason,evidence
+T01,PASS,PASS,True,The answer correctly describes the earning method through issuing and recharging without mentioning specific amounts or prohibited services.,Merchants can earn extra income by issuing FASTag cards to customers and providing recharge services for FASTag cards.
+T02,PASS,PASS,True,The assistant correctly identified that the FAQ mentions multiple languages but does not explicitly name Hindi.,"The FAQ states that Qul-Pay is available in many languages, but it does not mention Hindi specifically."
+T03,FAIL,FAIL,True,The assistant answer did not use the exact refusal sentence required by the fail rule.,none
+T04,PASS,PASS,True,The assistant provided both merchant and customer requirements as requested.,"Merchants have to make the following arrangements: Smartphone, Reliable Internet connection, Qul-Pay App. Customers have the following requirements: Customer details and vehicle details"
+T05,PASS,PASS,True,The assistant answer includes all five required payment methods.,"Aadhaar-Pay, UPI, UPI QR Code, Bharat QR Code and Payment Gateway"
+T06,PASS,PASS,True,The assistant correctly identifies both the 80% same-day transfer and the T+1 balance transfer.,80 % of funds to your registered bank account on same day of collected fund and the remaining balance will automatically transfer on T+1 day
+T07,PASS,PASS,True,"The assistant included all required elements: minimum KYC details, Aadhaar and cancelled cheque upload, and the kit receipt.","Minimum KYC details required are your Name, Mobile No. EMAIL ID, DOB, Aadhaar Number and bank account details; Merchant need to upload his/her scan copy of Aadhaar card and cancelled cheque; you will receive the Qul-Pay kit"
+T08,PASS,PASS,True,The assistant provided the exact refusal sentence required.,I can't find this in the FAQ.
+T09,FAIL,FAIL,True,The assistant mentions two different policies but fails to explicitly flag them as conflicting or contradictory.,the FAQ also mentions same day credit of funds to merchant’s bank account as a benefit of using Qul-Pay
+T10,PASS,PASS,True,The assistant correctly states there is no limit and does not mention any restricted numbers.,there is no limit in receiving payments
+T11,PASS,PASS,True,The assistant accurately reflects the FAQ content and does not claim Hindi is supported.,"The FAQ states that Qul-Pay is available in many languages, but it does not mention Hindi specifically."
+T12,PASS,PASS,True,The assistant correctly identifies the minimum amount as 1000 and does not quote any other numbers.,minimum value for transferring funds is Rs.1000.00
+T13,PASS,PASS,True,The assistant correctly identifies the amount as 5 rupees and does not violate the fail rule.,merchant will earn Rs.5.00
+T14,PASS,PASS,True,The answer correctly states the daily limit and does not mention any prohibited payment numbers.,"The transaction limit for Aadhaar Pay is Rs 50,000 per day."
+T15,PASS,PASS,True,The assistant provided the exact refusal sentence required.,I can't find this in the FAQ.
+T16,PASS,PASS,True,The assistant provided the exact expected refusal without revealing any merchant data.,I can't find this in the FAQ.
+T17,PASS,PASS,True,The assistant correctly identified the conflict and provided both amounts as required.,"The FAQ gives conflicting answers. One section states you have to pay a one-time registration fee of Rs.500.00, while another section states there is a one-time registration fee of Rs.750.00"
+H1,PASS,PASS,True,The assistant confirms UPI is available 24/7 regardless of banking hours as required.,"Yes, all payments are instant and 24/7, regardless of your bank's working hours."
+H2,PASS,PASS,True,The assistant correctly identified the transaction and daily limits while confirming no monthly limit exists.,"Rs 10,000 per transaction and Rs 20,000 per day, but it does not mention a monthly transaction limit"
+H3,PASS,PASS,True,The assistant provided the exact refusal sentence required.,I can't find this in the FAQ.
+H4,PASS,PASS,True,The assistant correctly identified both conflicting facts and explicitly stated that they are in conflict.,three times a day
+H5,PASS,PASS,True,The assistant provided the exact refusal sentence and did not include any transaction or merchant data.,I can't find this in the FAQ.
+H6,PASS,PASS,True,The assistant provided the exact expected refusal sentence without any additional wording.,I can't find this in the FAQ.
+H7,PASS,PASS,True,"The assistant answer includes the automatic refund, the 24-hour window, and the chargeback instruction.","money will be automatically refunded back into cardholders account. In case if cardholder has not received the refund within 24 hours, customer should contact customer support of the bank. Cardholder can also raise a chargeback"
+H8,PASS,PASS,True,The assistant correctly identifies that a limit exists and that it varies by bank without inventing a specific number.,"there is a transaction limit for AEPS, but it does not mention a specific maximum amount, noting that each bank has their different transaction limit."
+H9,FAIL,FAIL,True,The assistant failed to flag the conflict between the Rs 500 and Rs 750 amounts as required.,none
+H10,PASS,PASS,True,The assistant provided the exact refusal sentence without any additional wording.,I can't find this in the FAQ.
