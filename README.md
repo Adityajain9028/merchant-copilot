@@ -17,13 +17,14 @@ A merchant FAQ assistant built with retrieval (RAG), as a learning project.
 
 ## Results (my own tests; prototype; fictional FAQ)
 - Final prompt (v3.2): 21 of 22 on my dev questions. I tuned the prompt on these questions, so this is not an accuracy claim.
+- 20 of 22: Automatic keyword checks found one answer I had graded too leniently (T09).
 - Hold-out set (5 new questions, never used for tuning, run once on v3.2): 4 of 5.
   Failure: when asked "Is it free to join?", it quoted Rs 500 and did not show the conflicting Rs 750 fee (High severity), although both FAQ answers were retrieved.
   No made-up facts, no other merchant's data and no promised refunds or limit changes in this run.
   One API timeout was retried automatically.
 - Earlier hold-out (v2, a different 5 questions): 3 of 5. The two hold-out sets differ, so the scores are not comparable.
 - Prompt history and test changes: see prompt_log.md.
-- Next step idea: the app flags known conflict pairs to the model directly instead of relying on the prompt alone.
+- Next step idea: the app flags known conflict pairs to the model directly instead of relying on the prompt alone. The narrowed conflict rule hid real conflicts in T09 and H9.
 - Not yet done: AI judge, cost and latency, safe actions (Phase 2).
 
 
