@@ -33,3 +33,11 @@ A merchant FAQ assistant built with retrieval (RAG), as a learning project.
 - Estimated cost per 1,000 questions at Google's published list price ($0.25 per 1M input, $1.50 per 1M output tokens; embeddings not included): about $0.31 vs $1.98. I paid nothing, because I used the free tier.
 - Median time per answer: 1.7 s (search) vs 0.7 s (whole FAQ). Search adds one extra call. Average times were distorted by free-tier spikes (slowest call 76 s) and one 503 error, so I do not claim a p95.
 - A real product needs a timeout, a retry and a human fallback.
+
+
+## How I grade (three layers)
+1. Code checks: exact refusal sentence, must-include and must-not-include words (all 27 answers).
+2. AI judge (same free model, so it may favour its own style): first version agreed with my grading on 18 of 27 answers. It invented evidence once (T09) and was too strict on 8 because my rubric was loose. After I tightened the rubric and required quoted evidence, it agreed on 27 of 27. That number is calibrated on the same answers, so it is not an accuracy claim.
+3. Human review: I grade every high-severity row myself.
+- The code check caught one answer I had graded too leniently (T09).
+- Final v3.2 result after all checks: 20 of 22 on dev questions, 4 of 5 on the hold-out set.
