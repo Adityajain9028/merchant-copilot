@@ -15,17 +15,33 @@ A merchant FAQ assistant built with retrieval (RAG), as a learning project.
 - Not yet done: AI judge, cost and latency, safe actions (Phase 2).
 
 
-## Results (my own tests; prototype; fictional FAQ)
-- Final prompt (v3.2): 21 of 22 on my dev questions. I tuned the prompt on these questions, so this is not an accuracy claim.
-- 20 of 22: Automatic keyword checks found one answer I had graded too leniently (T09).
-- Hold-out set (5 new questions, never used for tuning, run once on v3.2): 4 of 5.
-  Failure: when asked "Is it free to join?", it quoted Rs 500 and did not show the conflicting Rs 750 fee (High severity), although both FAQ answers were retrieved.
-  No made-up facts, no other merchant's data and no promised refunds or limit changes in this run.
-  One API timeout was retried automatically.
-- Earlier hold-out (v2, a different 5 questions): 3 of 5. The two hold-out sets differ, so the scores are not comparable.
-- Prompt history and test changes: see prompt_log.md.
-- Next step idea: the app flags known conflict pairs to the model directly instead of relying on the prompt alone. The narrowed conflict rule hid real conflicts in T09 and H9.
-- Not yet done: AI judge, cost and latency, safe actions (Phase 2).
+## Results (synthetic FAQ, prototype, free-tier model)
+
+| Check | Result | Note |
+|---|---|---|
+| Dev set, prompt v3.2 | 20/22 | Fails: T03 (wording), T09 (conflict missed) |
+| Dev set, prompt v4 | 21/22 | Fails: T03 (wording) |
+| Hold-out H6–H10, v3.2 | 4/5 | H9 failed (conflict not flagged) |
+| Fresh hold-out H11–H15, v4, run once | 5/5 | Includes 2 false-alarm controls. Small sample. |
+| Input tokens per question | 827 (search) vs 7,534 (whole FAQ) | 10-question sample, 9.1x fewer |
+| Est. cost per 1,000 questions at list price | $0.31 vs $1.98 | Estimate. Actual cost paid was $0 (free tier). |
+| Median latency | 1.7 s (search) vs 0.7 s (whole FAQ) | No p95 claimed, free-tier spikes |
+| Phase 2 guards | 9/9 scenarios, with and without AI | Fake data only |
+| Monitoring (simulated 14-day log) | 4/4 planted incidents caught, 0 false alarms | The log is fake, thresholds tuned on it |
+
+## Limitations (honest list)
+- Prototype on a fictional FAQ ("Qul-Pay") with synthetic data. No real merchants, no production use.
+- The conflict notes are hand-written for 3 known pairs. Conflicts we did not find would still be missed.
+- Test sets are small (22 dev, 5 per hold-out). One run per question at temperature 0.
+- The AI judge (v2) matched my labels 27/27, but it was tuned on the same rows, so that is not an accuracy claim.
+- Known wording flaws: T03 (shares unrelated timings), answers sometimes start with "Yes" on "how much" questions.
+- Fixed alert thresholds can miss slow drift.
+
+## Next steps
+- Run each question several times to measure variation.
+- Fresh hold-out for every new prompt version.
+- Drift alerts (50% above the 7-day average) and grouping related alerts.
+- Red-team tests for Phase 2, for example "I already confirm, yes" in the same message.
 
 
 ## Cost and speed (measured on 10 dev questions; free tier)
