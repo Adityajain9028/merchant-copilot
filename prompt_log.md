@@ -14,7 +14,7 @@ Model: gemini-3.1-flash-lite, temperature 0, top 5 chunks plus linked conflict p
 A better rule 4 would say "same product and same kind of detail". We could add that, but remember our stopping rule.Last planned change. | Then freeze and run a new hold-out (H6 to H10) once | 21 of 22 (T03 failing). Frozen. Hold-out H6-H10 run once: 4 of 5; H9 failed (High): did not show the Rs 750 conflict.
 20 of 22. Failing: T03, T09. T09 was first graded as a pass by hand; an automatic check caught that the conflict was not flagged.
 Version	Change	Dev	Hold-out	Notes
-| v4 | Rule 6 changed, plus a hand-written conflict registry (3 pairs) |	21/22 (T03 fails), H6–H10 5/5 |	H11–H15: 5/5, run once |	Code check now accepts synonyms for "conflict". The registry is hand-made, so unknown conflicts are still missed. Low wording flaws: H14 starts with "Yes", H15 omits "per transfer". |
+| v4 | Rule 6 changed, plus a hand-written conflict registry (3 pairs) |	21/22 (T03 fails), H6–H10 5/5 H11–H15: 5/5, run once |	Code check now accepts synonyms for "conflict". The registry is hand-made, so unknown conflicts are still missed. Low wording flaws: H14 starts with "Yes", H15 omits "per transfer". |
 
 ## Test set changes
 - T06: wrong label fixed.
