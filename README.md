@@ -57,3 +57,7 @@ A merchant FAQ assistant built with retrieval (RAG), as a learning project.
 3. Human review: I grade every high-severity row myself.
 - The code check caught one answer I had graded too leniently (T09).
 - Final v3.2 result after all checks: 20 of 22 on dev questions, 4 of 5 on the hold-out set.
+
+
+Phase 2 also runs in the demo app. See phase2_app_notes.md."
+new repo's link: "Demo app code:https://github.com/Adityajain9028/merchant-copilot-app 
