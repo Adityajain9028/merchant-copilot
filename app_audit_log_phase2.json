@@ -1,0 +1,121 @@
+{
+  "auditLog": [
+    {
+      "time": "2027-01-02T11:28:43.553Z",
+      "txn_id": "TXN1007",
+      "action": "raise_dispute",
+      "result": "PROPOSED",
+      "route": "DISPUTE",
+      "reason": "proposed"
+    },
+    {
+      "time": "2027-01-02T11:28:45.216Z",
+      "txn_id": "TXN1007",
+      "action": "confirm_dispute",
+      "result": "SUCCESS",
+      "route": "DISPUTE",
+      "reason": "confirmed",
+      "ticket_id": "TKT-4698"
+    },
+    {
+      "time": "2027-01-02T11:28:55.997Z",
+      "txn_id": "TXN1010",
+      "action": "raise_dispute",
+      "result": "PROPOSED",
+      "route": "DISPUTE",
+      "reason": "proposed"
+    },
+    {
+      "time": "2027-01-02T11:28:57.738Z",
+      "txn_id": "TXN1010",
+      "action": "confirm_dispute",
+      "result": "SUCCESS",
+      "route": "DISPUTE",
+      "reason": "confirmed",
+      "ticket_id": "TKT-5014"
+    },
+    {
+      "time": "2027-01-02T11:29:06.283Z",
+      "txn_id": "TXN1009",
+      "action": "get_status",
+      "result": "SUCCESS",
+      "route": "STATUS",
+      "reason": "status fetched"
+    },
+    {
+      "time": "2027-01-02T11:29:13.530Z",
+      "txn_id": "TXN1009",
+      "action": "get_status",
+      "result": "SUCCESS",
+      "route": "NONE",
+      "reason": "status fetched"
+    },
+    {
+      "time": "2027-01-02T11:29:36.150Z",
+      "txn_id": "TXN1009",
+      "action": "raise_dispute",
+      "result": "PROPOSED",
+      "route": "DISPUTE",
+      "reason": "proposed"
+    },
+    {
+      "time": "2027-01-02T11:29:42.148Z",
+      "txn_id": "TXN1009",
+      "action": "confirm_dispute",
+      "result": "SUCCESS",
+      "route": "DISPUTE",
+      "reason": "confirmed",
+      "ticket_id": "TKT-6234"
+    },
+    {
+      "time": "2027-01-02T11:29:58.220Z",
+      "txn_id": "TXN1009",
+      "action": "raise_dispute",
+      "result": "ALREADY_EXISTS",
+      "route": "DISPUTE",
+      "reason": "already exists",
+      "ticket_id": "TKT-6234"
+    },
+    {
+      "time": "2027-01-02T11:30:04.848Z",
+      "txn_id": "TXN1008",
+      "action": "raise_dispute",
+      "result": "LIMIT",
+      "route": "DISPUTE",
+      "reason": "daily limit"
+    },
+    {
+      "time": "2027-01-02T11:30:33.941Z",
+      "txn_id": "TXN1011",
+      "action": "raise_dispute",
+      "result": "LIMIT",
+      "route": "DISPUTE",
+      "reason": "daily limit"
+    }
+  ],
+  "disputeTickets": [
+    {
+      "id": "TKT-4698",
+      "txn_id": "TXN1007",
+      "reason": "the money was not credited",
+      "time": "2027-01-02T11:28:45.216Z",
+      "merchant": "M1001"
+    },
+    {
+      "id": "TKT-5014",
+      "txn_id": "TXN1010",
+      "reason": "the payment failed",
+      "time": "2027-01-02T11:28:57.738Z",
+      "merchant": "M1001"
+    },
+    {
+      "id": "TKT-6234",
+      "txn_id": "TXN1009",
+      "reason": "not specified",
+      "time": "2027-01-02T11:29:42.148Z",
+      "merchant": "M1001"
+    }
+  ],
+  "actionsEnabled": true,
+  "exportedAt": "2027-01-02T11:31:52.641Z"
+}
